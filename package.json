@@ -1,0 +1,53 @@
+{
+  "name": "platform4x-document",
+  "version": "1.0.0",
+  "private": true,
+  "scripts": {
+    "docusaurus": "docusaurus",
+    "start": "npm run docusaurus start",
+    "server": "node server/index.js",
+    "build": "npm run docusaurus build",
+    "build:cloudflare": "cross-env DEPLOY_TARGET=cloudflare docusaurus build",
+    "swizzle": "npm run docusaurus swizzle",
+    "deploy": "npm run docusaurus deploy",
+    "clear": "npm run docusaurus clear",
+    "serve": "npm run docusaurus serve",
+    "write-translations": "docusaurus write-translations",
+    "write-heading-ids": "docusaurus write-heading-ids",
+    "validate:package": "node scripts/validate-package.mjs",
+    "update:skill": "node scripts/update-skill.mjs",
+    "sync:docs": "node scripts/sync-docs.mjs"
+  },
+  "dependencies": {
+    "@docusaurus/core": "3.10.2",
+    "@docusaurus/faster": "3.10.2",
+    "@docusaurus/preset-classic": "3.10.2",
+    "@docusaurus/theme-mermaid": "^3.10.2",
+    "@mdx-js/react": "^3.0.0",
+    "clsx": "^2.0.0",
+    "octokit": "^5.0.5",
+    "prism-react-renderer": "^2.3.0",
+    "react": "^19.0.0",
+    "react-dom": "^19.0.0"
+  },
+  "devDependencies": {
+    "@docusaurus/module-type-aliases": "3.10.2",
+    "@docusaurus/types": "3.10.2",
+    "cross-env": "^10.1.0"
+  },
+  "browserslist": {
+    "production": [
+      ">0.5%",
+      "not dead",
+      "not op_mini all"
+    ],
+    "development": [
+      "last 3 chrome version",
+      "last 3 firefox version",
+      "last 5 safari version"
+    ]
+  },
+  "engines": {
+    "node": ">=20.0"
+  }
+}

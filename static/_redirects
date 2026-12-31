@@ -1,0 +1,4 @@
+# Cloudflare Pages Redirects & Fallbacks
+# Root redirect if needed
+/docs /docs/crm/executive-summary 302
+/docs/executive-summary /docs/crm/executive-summary 301

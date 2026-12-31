@@ -1,0 +1,478 @@
+/* DocGitHistory Component Styles */
+
+.doc-git-history-card {
+  margin-top: 2rem;
+  margin-bottom: 1.5rem;
+  background: var(--ifm-card-background-color, #1e293b);
+  border: 1px solid var(--ifm-color-emphasis-200, rgba(255, 255, 255, 0.1));
+  border-radius: 12px;
+  overflow: hidden;
+  box-shadow: 0 4px 16px rgba(0, 0, 0, 0.12);
+  transition: all 0.2s ease-in-out;
+}
+
+.doc-git-history-card:hover {
+  border-color: var(--ifm-color-primary, #0078d4);
+  box-shadow: 0 6px 20px rgba(0, 120, 212, 0.18);
+}
+
+.doc-git-history-header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 1rem 1.25rem;
+  background: linear-gradient(135deg, rgba(30, 41, 59, 0.6) 0%, rgba(15, 23, 42, 0.8) 100%);
+  border-bottom: 1px solid rgba(255, 255, 255, 0.05);
+  gap: 1rem;
+  flex-wrap: wrap;
+}
+
+[data-theme='light'] .doc-git-history-header {
+  background: linear-gradient(135deg, #f8fafc 0%, #f1f5f9 100%);
+  border-bottom: 1px solid #e2e8f0;
+}
+
+.doc-git-meta-left {
+  display: flex;
+  align-items: center;
+  gap: 0.875rem;
+  flex: 1;
+  min-width: 280px;
+}
+
+.doc-git-icon-wrapper {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 40px;
+  height: 40px;
+  border-radius: 10px;
+  background: rgba(0, 120, 212, 0.15);
+  color: #38bdf8;
+  border: 1px solid rgba(56, 189, 248, 0.25);
+  flex-shrink: 0;
+}
+
+[data-theme='light'] .doc-git-icon-wrapper {
+  background: #e0f2fe;
+  color: #0284c7;
+  border-color: #bae6fd;
+}
+
+.doc-git-meta-text {
+  display: flex;
+  flex-direction: column;
+  gap: 0.35rem;
+}
+
+.doc-git-primary-info {
+  display: flex;
+  align-items: center;
+  gap: 0.45rem;
+  font-size: 0.92rem;
+  color: var(--ifm-font-color-base, #e2e8f0);
+  flex-wrap: wrap;
+}
+
+.doc-git-label {
+  color: #94a3b8;
+  font-size: 0.85rem;
+}
+
+.doc-git-time {
+  color: #38bdf8;
+  font-weight: 600;
+}
+
+[data-theme='light'] .doc-git-time {
+  color: #0284c7;
+}
+
+.doc-git-divider {
+  color: #64748b;
+  margin: 0 2px;
+}
+
+.doc-git-author-badge {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.4rem;
+  background: rgba(255, 255, 255, 0.06);
+  padding: 0.15rem 0.55rem;
+  border-radius: 20px;
+  border: 1px solid rgba(255, 255, 255, 0.1);
+  font-size: 0.86rem;
+  font-weight: 600;
+  color: #f1f5f9;
+}
+
+[data-theme='light'] .doc-git-author-badge {
+  background: #e2e8f0;
+  border-color: #cbd5e1;
+  color: #1e293b;
+}
+
+.doc-git-avatar {
+  width: 18px;
+  height: 18px;
+  border-radius: 50%;
+  object-fit: cover;
+}
+
+.doc-git-secondary-info {
+  display: flex;
+  align-items: center;
+  gap: 0.6rem;
+  font-size: 0.8rem;
+  color: #94a3b8;
+  flex-wrap: wrap;
+}
+
+.doc-git-file-info {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.35rem;
+}
+
+.doc-git-file-info code {
+  font-size: 0.78rem;
+  padding: 0.1rem 0.4rem;
+  border-radius: 4px;
+  background: rgba(0, 0, 0, 0.3);
+  color: #cbd5e1;
+  border: 1px solid rgba(255, 255, 255, 0.08);
+}
+
+[data-theme='light'] .doc-git-file-info code {
+  background: #f1f5f9;
+  color: #334155;
+  border-color: #e2e8f0;
+}
+
+.doc-git-commit-badge {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.25rem;
+}
+
+.doc-git-commit-tag {
+  color: #64748b;
+}
+
+.doc-git-commit-link code {
+  font-size: 0.78rem;
+  padding: 0.1rem 0.35rem;
+  background: rgba(56, 189, 248, 0.12);
+  color: #38bdf8;
+  border: 1px solid rgba(56, 189, 248, 0.25);
+  border-radius: 4px;
+  font-weight: 600;
+  transition: all 0.15s ease;
+}
+
+.doc-git-commit-link:hover code {
+  background: #38bdf8;
+  color: #0f172a;
+}
+
+.doc-git-branch-badge {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.25rem;
+  font-size: 0.78rem;
+  color: #10b981;
+  background: rgba(16, 185, 129, 0.1);
+  padding: 0.1rem 0.45rem;
+  border-radius: 4px;
+  border: 1px solid rgba(16, 185, 129, 0.25);
+  font-weight: 600;
+}
+
+/* Actions Right */
+.doc-git-meta-actions {
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+}
+
+.doc-git-btn {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.4rem;
+  padding: 0.45rem 0.75rem;
+  font-size: 0.82rem;
+  font-weight: 600;
+  border-radius: 8px;
+  border: 1px solid rgba(255, 255, 255, 0.12);
+  background: rgba(255, 255, 255, 0.05);
+  color: #e2e8f0;
+  cursor: pointer;
+  text-decoration: none;
+  transition: all 0.2s ease;
+}
+
+[data-theme='light'] .doc-git-btn {
+  background: #ffffff;
+  border-color: #cbd5e1;
+  color: #334155;
+}
+
+.doc-git-btn:hover {
+  background: rgba(0, 120, 212, 0.18);
+  border-color: #0078d4;
+  color: #38bdf8;
+  text-decoration: none;
+}
+
+.doc-git-btn-toggle.active {
+  background: #0078d4;
+  border-color: #0078d4;
+  color: #ffffff;
+}
+
+.doc-git-chevron {
+  font-size: 0.65rem;
+  opacity: 0.8;
+}
+
+.doc-git-btn-icon {
+  padding: 0.45rem 0.55rem;
+}
+
+.doc-git-copied-badge {
+  color: #10b981;
+  font-weight: 700;
+  font-size: 0.78rem;
+}
+
+/* Drawer / Timeline Styles */
+.doc-git-drawer {
+  padding: 1.25rem;
+  background: rgba(15, 23, 42, 0.95);
+  border-top: 1px solid rgba(255, 255, 255, 0.06);
+  animation: docGitFadeIn 0.25s ease-out;
+}
+
+[data-theme='light'] .doc-git-drawer {
+  background: #f8fafc;
+  border-top: 1px solid #e2e8f0;
+}
+
+@keyframes docGitFadeIn {
+  from {
+    opacity: 0;
+    transform: translateY(-6px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+.doc-git-drawer-header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  margin-bottom: 1rem;
+  padding-bottom: 0.75rem;
+  border-bottom: 1px solid rgba(255, 255, 255, 0.08);
+  flex-wrap: wrap;
+  gap: 0.5rem;
+}
+
+[data-theme='light'] .doc-git-drawer-header {
+  border-bottom-color: #e2e8f0;
+}
+
+.doc-git-drawer-title {
+  display: flex;
+  flex-direction: column;
+  gap: 0.2rem;
+  font-weight: 700;
+  font-size: 0.92rem;
+  color: #f8fafc;
+}
+
+[data-theme='light'] .doc-git-drawer-title {
+  color: #0f172a;
+}
+
+.doc-git-drawer-sub {
+  font-size: 0.78rem;
+  color: #94a3b8;
+  font-weight: normal;
+}
+
+.doc-git-drawer-sub code {
+  font-size: 0.75rem;
+  padding: 0.05rem 0.3rem;
+}
+
+.doc-git-drawer-links {
+  display: flex;
+  gap: 0.8rem;
+}
+
+.doc-git-drawer-link {
+  font-size: 0.8rem;
+  font-weight: 600;
+  color: #38bdf8;
+  text-decoration: none;
+}
+
+.doc-git-drawer-link:hover {
+  text-decoration: underline;
+}
+
+/* Timeline */
+.doc-git-timeline {
+  display: flex;
+  flex-direction: column;
+  position: relative;
+  padding-left: 1.5rem;
+  border-left: 2px solid rgba(56, 189, 248, 0.25);
+  margin-left: 0.5rem;
+  gap: 1rem;
+}
+
+[data-theme='light'] .doc-git-timeline {
+  border-left-color: #bae6fd;
+}
+
+.doc-git-timeline-item {
+  position: relative;
+}
+
+.doc-git-timeline-marker {
+  position: absolute;
+  left: -1.82rem;
+  top: 0.35rem;
+  width: 10px;
+  height: 10px;
+  border-radius: 50%;
+  background: #38bdf8;
+  border: 2px solid #0f172a;
+  box-shadow: 0 0 0 2px rgba(56, 189, 248, 0.4);
+}
+
+[data-theme='light'] .doc-git-timeline-marker {
+  border-color: #ffffff;
+}
+
+.doc-git-timeline-content {
+  display: flex;
+  flex-direction: column;
+  gap: 0.3rem;
+  background: rgba(255, 255, 255, 0.03);
+  padding: 0.75rem 0.9rem;
+  border-radius: 8px;
+  border: 1px solid rgba(255, 255, 255, 0.06);
+}
+
+[data-theme='light'] .doc-git-timeline-content {
+  background: #ffffff;
+  border-color: #e2e8f0;
+}
+
+.doc-git-commit-row {
+  display: flex;
+  align-items: flex-start;
+  gap: 0.6rem;
+  flex-wrap: wrap;
+}
+
+.doc-git-commit-sha code {
+  font-size: 0.78rem;
+  font-weight: 700;
+  padding: 0.15rem 0.4rem;
+  background: rgba(0, 120, 212, 0.2);
+  color: #38bdf8;
+  border-radius: 4px;
+  border: 1px solid rgba(56, 189, 248, 0.3);
+}
+
+.doc-git-commit-msg {
+  font-size: 0.88rem;
+  font-weight: 600;
+  color: #f1f5f9;
+}
+
+[data-theme='light'] .doc-git-commit-msg {
+  color: #1e293b;
+}
+
+.doc-git-commit-meta {
+  display: flex;
+  align-items: center;
+  gap: 0.45rem;
+  font-size: 0.78rem;
+  color: #94a3b8;
+  flex-wrap: wrap;
+}
+
+.doc-git-commit-author {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.35rem;
+}
+
+.doc-git-commit-avatar {
+  width: 16px;
+  height: 16px;
+  border-radius: 50%;
+}
+
+.doc-git-author-link {
+  color: #cbd5e1;
+  font-weight: 600;
+  text-decoration: none;
+}
+
+[data-theme='light'] .doc-git-author-link {
+  color: #475569;
+}
+
+.doc-git-author-link:hover {
+  color: #38bdf8;
+  text-decoration: underline;
+}
+
+.doc-git-commit-dot {
+  color: #64748b;
+}
+
+.doc-git-commit-time {
+  color: #94a3b8;
+}
+
+.doc-git-loading {
+  display: flex;
+  align-items: center;
+  gap: 0.6rem;
+  padding: 1.5rem;
+  justify-content: center;
+  color: #94a3b8;
+  font-size: 0.85rem;
+}
+
+.doc-git-spinner {
+  width: 16px;
+  height: 16px;
+  border: 2px solid rgba(56, 189, 248, 0.3);
+  border-top-color: #38bdf8;
+  border-radius: 50%;
+  animation: docGitSpin 0.7s linear infinite;
+}
+
+@keyframes docGitSpin {
+  to {
+    transform: rotate(360deg);
+  }
+}
+
+.doc-git-empty-box {
+  text-align: center;
+  padding: 1.25rem;
+  color: #94a3b8;
+  font-size: 0.85rem;
+}
