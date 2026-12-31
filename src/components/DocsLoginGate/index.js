@@ -4,7 +4,7 @@ import { useHistory } from '@docusaurus/router';
 import useBaseUrl from '@docusaurus/useBaseUrl';
 import { AUTH_CONFIG } from '../../utils/authConfig';
 
-export default function CrmLoginGate({
+export default function DocsLoginGate({
   returnUrl = '/docs/crm/executive-summary',
   currentUser = null,
   isUnauthorized = false,

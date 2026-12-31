@@ -1,6 +1,6 @@
 /**
- * Product metadata, short codes, and helpers for FaazTech Solutions products.
- * Supported Short Codes: HRM, CRM, MAINTENANCE, ERP, CX, E-INVOICE, PLATFORM4X
+ * Product metadata, short codes, and helpers for this documentation template.
+ * Supported Short Codes: PLATFORM4X
  */
 
 export const FTS_PRODUCTS_LIST = [
@@ -23,7 +23,7 @@ export function getProductCodeFromPath(path = '') {
  * Extract or infer product short code from an issue object
  */
 export function getProductCodeFromIssue(issue) {
-  if (!issue) return 'CRM';
+  if (!issue) return 'PLATFORM4X';
 
   // 1. Direct product property
   if (issue.product && typeof issue.product === 'string') {

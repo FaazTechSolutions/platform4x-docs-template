@@ -2,7 +2,7 @@ import React, { useState, useEffect } from 'react';
 import Layout from '@theme/Layout';
 import { useLocation } from '@docusaurus/router';
 import { AUTH_CONFIG } from '../utils/authConfig';
-import CrmLoginGate from '../components/CrmLoginGate';
+import DocsLoginGate from '../components/DocsLoginGate';
 
 export default function LoginPage() {
   const location = useLocation();
@@ -41,7 +41,7 @@ export default function LoginPage() {
       noNavbar={true}
       noFooter={true}
     >
-      <CrmLoginGate
+      <DocsLoginGate
         returnUrl={returnUrl}
         currentUser={currentUser}
         isUnauthorized={isUnauthorized}

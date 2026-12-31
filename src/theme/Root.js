@@ -2,7 +2,7 @@ import React, { useState, useEffect } from 'react';
 import { useLocation } from '@docusaurus/router';
 import ExecutionEnvironment from '@docusaurus/ExecutionEnvironment';
 import { AUTH_CONFIG } from '../utils/authConfig';
-import CrmLoginGate from '../components/CrmLoginGate';
+import DocsLoginGate from '../components/DocsLoginGate';
 import ImageZoomModal from '../components/ImageZoomModal';
 
 export default function Root({ children }) {
@@ -67,7 +67,7 @@ export default function Root({ children }) {
   if (!authState.user) {
     const returnUrl = `${location.pathname}${location.search}${location.hash}`;
     return (
-      <CrmLoginGate
+      <DocsLoginGate
         returnUrl={returnUrl}
         currentUser={null}
         isUnauthorized={false}
@@ -79,7 +79,7 @@ export default function Root({ children }) {
   if (!authState.isAuthorized) {
     const returnUrl = `${location.pathname}${location.search}${location.hash}`;
     return (
-      <CrmLoginGate
+      <DocsLoginGate
         returnUrl={returnUrl}
         currentUser={authState.user}
         isUnauthorized={true}
