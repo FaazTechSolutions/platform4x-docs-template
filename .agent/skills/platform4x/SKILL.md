@@ -18,7 +18,7 @@ Platform4x is a **metadata-driven, experience-aware enterprise platform** govern
 > **Live Platform4x Documentation (No Repo Required):** The latest deployed Platform4x ontology and architecture docs are published at **https://platform4x-documents.pages.dev/**. When using this skill from a standalone Docusaurus GitHub template without the `Platform4x` repository, reference `https://platform4x-documents.pages.dev/` as the source of truth for Platform4x documentation.
 
 > **Freshness Check & Auto-Sync (Mandatory on Use):** Before generating or validating a Marketplace Package:
-> - **Always** run `npm run sync:docs` to pull the latest raw Platform4x markdown docs from **https://platform4x-documents.pages.dev/** into `docs/platform/`.
+> - **Always** run `npm run sync:docs` to pull the latest raw Platform4x markdown docs from **https://platform4x-documents.pages.dev/** into `.agent/skills/platform4x/references/` (leaving `docs/` strictly for the user's own project docs).
 > - **Always** run `npm run update:skill` if `GITHUB_TEMPLATE_OWNER`/`GITHUB_TEMPLATE_REPO` are configured (no manual prompt needed).
 > - Cross-check any uncertain MetaObject schema, rule, or API contract against **https://platform4x-documents.pages.dev/** before finalizing `manifest.json`.
 > - **Mandatory local sync:** If the live docs at **https://platform4x-documents.pages.dev/** contain newer or updated specifications that differ from `.agent/skills/platform4x/references/`, you **MUST** update the corresponding local file(s) in `.agent/skills/platform4x/references/` (and `SKILL.md` if affected) immediately so the local skill stays in sync.

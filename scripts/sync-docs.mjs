@@ -16,7 +16,7 @@ const baseUrl = (
   process.env.PLATFORM4X_DOCS_URL || 'https://platform4x-documents.pages.dev'
 ).replace(/\/$/, '');
 
-const targetRoot = path.resolve(process.cwd(), 'docs');
+const targetRoot = path.resolve(process.cwd(), '.agent', 'skills', 'platform4x', 'references');
 const manifestUrl = `${baseUrl}/raw-docs/manifest.json`;
 
 async function main() {
@@ -42,13 +42,14 @@ async function main() {
       throw new Error(`Failed to fetch ${fileUrl} (HTTP ${fileRes.status})`);
     }
     const content = await fileRes.text();
-    const outPath = path.join(targetRoot, rel);
+    const localRel = rel.replace(/^platform\//, '');
+    const outPath = path.join(targetRoot, localRel);
     fs.mkdirSync(path.dirname(outPath), { recursive: true });
     fs.writeFileSync(outPath, content, 'utf8');
     downloaded++;
   }
 
-  console.log(`Synced ${downloaded} Platform4x doc files into docs/platform/.`);
+  console.log(`Synced ${downloaded} Platform4x reference files into .agent/skills/platform4x/references/.`);
 }
 
 main().catch((err) => {
