@@ -4,7 +4,7 @@
  */
 
 export const FTS_PRODUCTS_LIST = [
-  { code: 'PLATFORM4X', name: 'Platform4x', defaultDoc: '/docs/platform/core', color: '#db2777' },
+  { code: 'PLATFORM4X', name: 'Platform4x', defaultDoc: '/docs', color: '#db2777' },
 ];
 
 export const VALID_PRODUCT_CODES = ['PLATFORM4X'];

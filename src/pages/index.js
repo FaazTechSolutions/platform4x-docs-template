@@ -105,10 +105,10 @@ const PRODUCTS = [
   {
     icon: '⚡',
     title: 'Platform4x Model',
-    badge: 'Available • 7 Docs',
+    badge: 'Available •',
     badgeClass: 'b2b',
     desc: 'Metadata-driven ontology backbone covering MetaTable & MetaCatalog, Entity & Field Model, MetaRef dependency graph, Schema Registry, Party Model & Multi-Tenancy, and Blueprints & Design Layer.',
-    link: '/docs/platform/core',
+    link: '/docs',
     isAvailable: true,
   },
 ];

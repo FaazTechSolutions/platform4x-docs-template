@@ -11,8 +11,8 @@ export const FTS_PRODUCTS = [
     icon: '⚡',
     badge: '7 Docs',
     badgeClass: 'b2b',
-    pathPrefix: '/docs/platform',
-    link: '/docs/platform/core',
+    pathPrefix: '/docs',
+    link: '/docs',
     desc: 'MetaTable, Entity Model, MetaRef, Schema Registry, Party Model & Blueprints'
   },
 ];
